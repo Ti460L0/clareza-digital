@@ -177,3 +177,6 @@ Contador de visitas únicas no rodapé somente sem backend: não implementado. T
 - Quatro prompts reutilizáveis: aula, vídeo narrado, resumo/cartões e revisão de rascunho. Ferramentas não devem inventar fontes, testes ou resultados nem publicar automaticamente. A orientação de revisão refere-se a novas contribuições; nenhum vídeo existente foi revisto ou gerado nesta entrega.
 - Criados modelos GitHub de proposta de conteúdo e pull request com checklist. Índice atualizado. Links locais nos seis documentos de entrada/guia/modelo conferidos sem destinos ausentes; exemplo TypeScript compilado isoladamente e aceito pelo lessonSchema real. git diff --check passou. Sem alteração do aplicativo, sem nova bateria de testes e sem implantação do site.
 - Envio desta documentação autorizado pelo pedido de disponibilizá-la no GitHub; commits mantêm identidade existente, sem coautoria.
+
+## README do repositório público — 17/12/2026
+- Abertura do README reescrita para apresentação: descrição, link do site, stack e o que está publicado. Removidas notas internas de processo. Somente documentação; sem mudança no aplicativo, sem testes e sem implantação.
